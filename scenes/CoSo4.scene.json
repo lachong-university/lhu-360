@@ -1,0 +1,2655 @@
+{
+  "version": 1,
+  "name": "CoSo4",
+  "sky": {
+    "mode": "skybox",
+    "zenith": "#2f86de",
+    "midSky": "#6db7f5",
+    "horizon": "#dbe8f1",
+    "cloudOpacity": 100,
+    "rotation": 0
+  },
+  "lighting": {
+    "ambient": 1,
+    "sky": "#ffffff",
+    "ground": "#8a9488"
+  },
+  "objects": [
+    {
+      "name": "Dat",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "BoxCollider": {
+          "enabled": true,
+          "center": [
+            0,
+            -1,
+            0
+          ],
+          "size": [
+            600,
+            2,
+            600
+          ],
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "KhuPho",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "KhuPhoCoSo4": {},
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "CoSo",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {}
+    },
+    {
+      "name": "LHU_CoSo4",
+      "path": "CoSo/LHU_CoSo4",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "assetUrl": "/models/LHU_CoSo4.glb",
+      "position": [
+        -4,
+        13.83,
+        2.3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "VaChamDoDac",
+      "path": "CoSo/LHU_CoSo4/VaChamDoDac",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "VaChamCoSo4": {},
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "VungRong",
+      "path": "CoSo/LHU_CoSo4/VungRong",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "VungRongCoSo4": {}
+      }
+    },
+    {
+      "name": "ChoDung",
+      "path": "CoSo/ChoDung",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        -7.5,
+        0,
+        15.6
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "PlayerSpawn": {}
+      }
+    },
+    {
+      "name": "PhongBan",
+      "path": "CoSo/PhongBan",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {}
+    },
+    {
+      "name": "PhongMay6",
+      "path": "CoSo/PhongBan/PhongMay6",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        -6.45,
+        3.5,
+        -0.3
+      ],
+      "rotationDeg": [
+        0,
+        0.0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "PhongBan": {
+          "ten": "Phòng máy 6",
+          "noi": "Tầng 1",
+          "hinh": "mayTinh",
+          "coViTri": true
+        }
+      }
+    },
+    {
+      "name": "DieuKhien",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "prefab": "KhungThamQuan"
+    },
+    {
+      "name": "arm_chairs",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/arm_chairs",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "cab_binders",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/cab_binders",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "cab_glass",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/cab_glass",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "cab_lines",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/cab_lines",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "cabinets",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/cabinets",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ceiling_grid",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ceiling_grid",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "chair_swivel",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/chair_swivel",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "chair_visitor",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/chair_visitor",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "chair_wood",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/chair_wood",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "desk",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/desk",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "desk_details",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/desk_details",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "elec_cabinets",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/elec_cabinets",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "entry_chair",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/entry_chair",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "extinguishers",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/extinguishers",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "floor_fan",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/floor_fan",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "gl_blue",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/gl_blue",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "gl_gold",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/gl_gold",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "gl_red",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/gl_red",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "glass_text",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/glass_text",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "lab_chairs",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/lab_chairs",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "lab_legs",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/lab_legs",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "lab_text",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/lab_text",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "lab_tops",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/lab_tops",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "laptop_base",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/laptop_base",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "laptop_screens",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/laptop_screens",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "lhu_blue",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/lhu_blue",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "lhu_gold",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/lhu_gold",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "lhu_red",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/lhu_red",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "lobby_grout",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/lobby_grout",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "logo_text",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/logo_text",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "plant_leaves",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/plant_leaves",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "plant_pot",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/plant_pot",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "rc_desk",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/rc_desk",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "rc_divider",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/rc_divider",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "rc_keyboards",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/rc_keyboards",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "rc_monitors",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/rc_monitors",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "rc_screens",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/rc_screens",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "rm_table_leg",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/rm_table_leg",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "rm_table_top",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/rm_table_top",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "sd_desk",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/sd_desk",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "sd_keyboards",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/sd_keyboards",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "sd_monitors",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/sd_monitors",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "sd_printer",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/sd_printer",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "sd_screens",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/sd_screens",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "shed_gate",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/shed_gate",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "shed_gate_open",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/shed_gate_open",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "shredder",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/shredder",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "side_table",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/side_table",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "sign_lines",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/sign_lines",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "sign_text",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/sign_text",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ss_bag",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ss_bag",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ss_basket",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ss_basket",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ss_container",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ss_container",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ss_kettle",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ss_kettle",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ss_mop",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ss_mop",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ss_pump",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ss_pump",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ss_pump_pad",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ss_pump_pad",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ss_pump_pipe",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ss_pump_pipe",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ss_yellow_box",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/ss_yellow_box",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "staff_chairs",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/staff_chairs",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "stu_chair_frames",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/stu_chair_frames",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "stu_chairs",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/stu_chairs",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_gate_l",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_gate_l",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_gate_r",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_gate_r",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_grout",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_grout",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_mop_handle",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_mop_handle",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_mop_head",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_mop_head",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_railing",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_railing",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_side_fence",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_side_fence",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_stone_chairs",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_stone_chairs",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_stone_table",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_stone_table",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_tap",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_tap",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "yard_tap_valve",
+      "path": "CoSo/LHU_CoSo4/CS4_Building/yard_tap_valve",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": false,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "name": "360_LHU",
+  "scenesDir": "scenes",
+  "assets": {
+    "dir": "models",
+    "url": "/models"
+  },
+  "scripts": "scripts",
+  "tags": [
+    "Untagged"
+  ],
+  "layers": [
+    "Default"
+  ],
+  "components": {
+    "PlayerSpawn": {
+      "label": "Chỗ đứng (Player Spawn)",
+      "gizmo": "marker",
+      "fields": {}
+    },
+    "NenDat": {
+      "label": "Nền đất, đường, sông",
+      "fields": {}
+    },
+    "NhaDan": {
+      "label": "Khối nhà dân",
+      "fields": {}
+    },
+    "CayCoi": {
+      "label": "Khối cây cối",
+      "fields": {}
+    },
+    "KhoiCoSo1": {
+      "label": "Khối tạm Cơ Sở 1",
+      "fields": {}
+    },
+    "KhoiCoSo2": {
+      "label": "Khối tạm Cơ Sở 2",
+      "fields": {}
+    },
+    "KhoiCoSo3": {
+      "label": "Khối tạm Cơ Sở 3",
+      "fields": {}
+    },
+    "KhoiCoSo4": {
+      "label": "Khối tạm Cơ Sở 4",
+      "fields": {}
+    },
+    "KhoiCoSo5": {
+      "label": "Khối tạm Cơ Sở 5",
+      "fields": {}
+    },
+    "KhoiCoSo6": {
+      "label": "Khối tạm Cơ Sở 6",
+      "fields": {}
+    },
+    "KhoiCoSoDuoc": {
+      "label": "Khối tạm Cơ Sở Dược",
+      "fields": {}
+    },
+    "KhoiCoSoLHBS": {
+      "label": "Khối tạm Cơ Sở LHBS",
+      "fields": {}
+    },
+    "KhoiCoSoGDTC": {
+      "label": "Khối tạm Sân Thể Chất",
+      "fields": {}
+    },
+    "KhuPhoCoSo1": {
+      "label": "Khu phố quanh Cơ Sở 1",
+      "fields": {}
+    },
+    "KhuPhoCoSo2": {
+      "label": "Khu phố quanh Cơ Sở 2",
+      "fields": {}
+    },
+    "KhuPhoCoSo3": {
+      "label": "Khu phố quanh Cơ Sở 3",
+      "fields": {}
+    },
+    "KhuPhoCoSo4": {
+      "label": "Khu phố quanh Cơ Sở 4",
+      "fields": {}
+    },
+    "KhuPhoCoSo5": {
+      "label": "Khu phố quanh Cơ Sở 5",
+      "fields": {}
+    },
+    "KhuPhoCoSo6": {
+      "label": "Khu phố quanh Cơ Sở 6",
+      "fields": {}
+    },
+    "KhuPhoCoSoDuoc": {
+      "label": "Khu phố quanh Cơ Sở Dược",
+      "fields": {}
+    },
+    "KhuPhoCoSoLHBS": {
+      "label": "Khu phố quanh Cơ Sở LHBS",
+      "fields": {}
+    },
+    "KhuPhoCoSoGDTC": {
+      "label": "Khu phố quanh Sân Thể Chất",
+      "fields": {}
+    },
+    "VaChamCoSo1": {
+      "label": "Va chạm đồ đạc Cơ Sở 1",
+      "fields": {}
+    },
+    "VaChamCoSo4": {
+      "label": "Va chạm đồ đạc Cơ Sở 4",
+      "fields": {}
+    },
+    "VaChamCoSoGDTC": {
+      "label": "Va chạm đồ đạc Sân Thể Chất",
+      "fields": {}
+    },
+    "VungRongCoSo1": {
+      "label": "Phòng trống Cơ Sở 1 (chặn freecam)",
+      "fields": {}
+    },
+    "VungRongCoSo2": {
+      "label": "Phòng trống Cơ Sở 2 (chặn freecam)",
+      "fields": {}
+    },
+    "VungRongCoSo3": {
+      "label": "Phòng trống Cơ Sở 3 (chặn freecam)",
+      "fields": {}
+    },
+    "VungRongCoSo4": {
+      "label": "Phòng trống Cơ Sở 4 (chặn freecam)",
+      "fields": {}
+    },
+    "VungRongCoSo5": {
+      "label": "Phòng trống Cơ Sở 5 (chặn freecam)",
+      "fields": {}
+    },
+    "VungRongCoSo6": {
+      "label": "Phòng trống Cơ Sở 6 (chặn freecam)",
+      "fields": {}
+    },
+    "VungRongCoSoDuoc": {
+      "label": "Phòng trống Cơ Sở Dược (chặn freecam)",
+      "fields": {}
+    },
+    "VungRongCoSoGDTC": {
+      "label": "Phòng trống Sân Thể Chất (chặn freecam)",
+      "fields": {}
+    },
+    "NhanVatNam": {
+      "label": "Nhân vật nam",
+      "fields": {}
+    },
+    "NhanVatNu": {
+      "label": "Nhân vật nữ",
+      "fields": {}
+    }
+  },
+  "settings": {
+    "sky": {
+      "label": "Sky",
+      "fields": {
+        "mode": {
+          "type": "select",
+          "label": "Background",
+          "default": "skybox",
+          "options": [
+            "skybox",
+            "solid"
+          ]
+        },
+        "zenith": {
+          "type": "color",
+          "label": "Zenith",
+          "default": "#3b5f8a"
+        },
+        "midSky": {
+          "type": "color",
+          "label": "Mid sky",
+          "default": "#8fb0cc"
+        },
+        "horizon": {
+          "type": "color",
+          "label": "Horizon",
+          "default": "#d5dde2"
+        },
+        "cloudOpacity": {
+          "type": "number",
+          "label": "Cloud opacity",
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 1
+        },
+        "rotation": {
+          "type": "number",
+          "label": "Rotation",
+          "default": 0,
+          "min": 0,
+          "max": 359,
+          "step": 1
+        }
+      }
+    }
+  },
+  "previews": {
+    "NenDat": {
+      "module": "scripts/thanhPho.ts",
+      "export": "dungNenDat"
+    },
+    "NhaDan": {
+      "module": "scripts/thanhPho.ts",
+      "export": "dungNhaDan"
+    },
+    "CayCoi": {
+      "module": "scripts/thanhPho.ts",
+      "export": "dungCayCoi"
+    },
+    "KhoiCoSo1": {
+      "module": "scripts/khoiCoSo.ts",
+      "export": "khoiCs1"
+    },
+    "KhoiCoSo2": {
+      "module": "scripts/khoiCoSo.ts",
+      "export": "khoiCs2"
+    },
+    "KhoiCoSo3": {
+      "module": "scripts/khoiCoSo.ts",
+      "export": "khoiCs3"
+    },
+    "KhoiCoSo4": {
+      "module": "scripts/khoiCoSo.ts",
+      "export": "khoiCs4"
+    },
+    "KhoiCoSo5": {
+      "module": "scripts/khoiCoSo.ts",
+      "export": "khoiCs5"
+    },
+    "KhoiCoSo6": {
+      "module": "scripts/khoiCoSo.ts",
+      "export": "khoiCs6"
+    },
+    "KhoiCoSoDuoc": {
+      "module": "scripts/khoiCoSo.ts",
+      "export": "khoiDuoc"
+    },
+    "KhoiCoSoLHBS": {
+      "module": "scripts/khoiCoSo.ts",
+      "export": "khoiLhbs"
+    },
+    "KhoiCoSoGDTC": {
+      "module": "scripts/khoiCoSo.ts",
+      "export": "khoiGdtc"
+    },
+    "KhuPhoCoSo1": {
+      "module": "scripts/khuPho.ts",
+      "export": "khuCs1"
+    },
+    "KhuPhoCoSo2": {
+      "module": "scripts/khuPho.ts",
+      "export": "khuCs2"
+    },
+    "KhuPhoCoSo3": {
+      "module": "scripts/khuPho.ts",
+      "export": "khuCs3"
+    },
+    "KhuPhoCoSo4": {
+      "module": "scripts/khuPho.ts",
+      "export": "khuCs4"
+    },
+    "KhuPhoCoSo5": {
+      "module": "scripts/khuPho.ts",
+      "export": "khuCs5"
+    },
+    "KhuPhoCoSo6": {
+      "module": "scripts/khuPho.ts",
+      "export": "khuCs6"
+    },
+    "KhuPhoCoSoDuoc": {
+      "module": "scripts/khuPho.ts",
+      "export": "khuDuoc"
+    },
+    "KhuPhoCoSoLHBS": {
+      "module": "scripts/khuPho.ts",
+      "export": "khuLhbs"
+    },
+    "KhuPhoCoSoGDTC": {
+      "module": "scripts/khuPho.ts",
+      "export": "khuGdtc"
+    },
+    "VaChamCoSo1": {
+      "module": "scripts/vaCham.ts",
+      "export": "vaChamCs1"
+    },
+    "VaChamCoSo4": {
+      "module": "scripts/vaCham.ts",
+      "export": "vaChamCs4"
+    },
+    "VaChamCoSoGDTC": {
+      "module": "scripts/vaCham.ts",
+      "export": "vaChamGdtc"
+    },
+    "VungRongCoSo1": {
+      "module": "scripts/vungRong.ts",
+      "export": "rongCs1"
+    },
+    "VungRongCoSo2": {
+      "module": "scripts/vungRong.ts",
+      "export": "rongCs2"
+    },
+    "VungRongCoSo3": {
+      "module": "scripts/vungRong.ts",
+      "export": "rongCs3"
+    },
+    "VungRongCoSo4": {
+      "module": "scripts/vungRong.ts",
+      "export": "rongCs4"
+    },
+    "VungRongCoSo5": {
+      "module": "scripts/vungRong.ts",
+      "export": "rongCs5"
+    },
+    "VungRongCoSo6": {
+      "module": "scripts/vungRong.ts",
+      "export": "rongCs6"
+    },
+    "VungRongCoSoDuoc": {
+      "module": "scripts/vungRong.ts",
+      "export": "rongDuoc"
+    },
+    "VungRongCoSoGDTC": {
+      "module": "scripts/vungRong.ts",
+      "export": "rongGdtc"
+    },
+    "NhanVatNam": {
+      "module": "scripts/nhanVat.ts",
+      "export": "dungNam"
+    },
+    "NhanVatNu": {
+      "module": "scripts/nhanVat.ts",
+      "export": "dungNu"
+    }
+  }
+}

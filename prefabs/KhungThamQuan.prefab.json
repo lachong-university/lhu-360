@@ -1,0 +1,1332 @@
+{
+  "version": 1,
+  "name": "KhungThamQuan",
+  "objects": [
+    {
+      "name": "KhungThamQuan",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "ThamQuan": {},
+        "TrenCao": {},
+        "Freecam": {}
+      }
+    },
+    {
+      "name": "NangXa",
+      "path": "KhungThamQuan/NangXa",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        10,
+        0
+      ],
+      "rotationDeg": [
+        -50,
+        -35,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "Light": {
+          "enabled": true,
+          "kind": "Directional",
+          "color": "#fff4e0",
+          "intensity": 1,
+          "range": 15,
+          "angle": 50,
+          "softness": 0.3,
+          "castShadows": true,
+          "shadowDistance": 260
+        }
+      }
+    },
+    {
+      "name": "NangGan",
+      "path": "KhungThamQuan/NangGan",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": false,
+      "position": [
+        0,
+        10,
+        0
+      ],
+      "rotationDeg": [
+        -50,
+        -35,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "Light": {
+          "enabled": true,
+          "kind": "Directional",
+          "color": "#fff4e0",
+          "intensity": 1,
+          "range": 15,
+          "angle": 50,
+          "softness": 0.3,
+          "castShadows": true,
+          "shadowDistance": 90
+        }
+      }
+    },
+    {
+      "name": "Camera",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        120,
+        200
+      ],
+      "rotationDeg": [
+        -30,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "Camera": {
+          "enabled": true,
+          "fov": 50,
+          "near": 0.1,
+          "far": 9000
+        }
+      },
+      "path": "KhungThamQuan/Camera"
+    },
+    {
+      "name": "NguoiChoi",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0.1,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "components": {
+        "CharacterController": {
+          "enabled": true,
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "radius": 0.35,
+          "height": 1.8,
+          "slopeLimit": 50,
+          "stepOffset": 0.35
+        },
+        "DiBo": {}
+      },
+      "path": "KhungThamQuan/NguoiChoi"
+    },
+    {
+      "name": "NhanVat",
+      "path": "KhungThamQuan/NguoiChoi/NhanVat",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "nam",
+      "path": "KhungThamQuan/NguoiChoi/NhanVat/nam",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "NhanVatNam": {},
+        "Animator": {
+          "enabled": true,
+          "controller": {
+            "entry": "DiLai",
+            "parameters": [
+              {
+                "name": "speed",
+                "type": "number",
+                "value": 0
+              },
+              {
+                "name": "air",
+                "type": "boolean",
+                "value": false
+              }
+            ],
+            "states": [
+              {
+                "name": "DiLai",
+                "clip": "",
+                "blend": {
+                  "parameter": "speed",
+                  "clips": [
+                    {
+                      "clip": "Idle",
+                      "at": 0
+                    },
+                    {
+                      "clip": "Walking",
+                      "at": 2.2
+                    },
+                    {
+                      "clip": "Running",
+                      "at": 6.5
+                    }
+                  ]
+                },
+                "speed": 1.5,
+                "loop": true,
+                "x": 80,
+                "y": 90
+              },
+              {
+                "name": "Nhay",
+                "clip": "Jump",
+                "blend": null,
+                "speed": 1,
+                "loop": false,
+                "x": 320,
+                "y": 90
+              }
+            ],
+            "transitions": [
+              {
+                "from": "DiLai",
+                "to": "Nhay",
+                "duration": 0.12,
+                "atEnd": false,
+                "when": [
+                  {
+                    "parameter": "air",
+                    "is": "=",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "from": "Nhay",
+                "to": "DiLai",
+                "duration": 0.15,
+                "atEnd": false,
+                "when": [
+                  {
+                    "parameter": "air",
+                    "is": "=",
+                    "value": false
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "nu",
+      "path": "KhungThamQuan/NguoiChoi/NhanVat/nu",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "NhanVatNu": {},
+        "Animator": {
+          "enabled": true,
+          "controller": {
+            "entry": "DiLai",
+            "parameters": [
+              {
+                "name": "speed",
+                "type": "number",
+                "value": 0
+              },
+              {
+                "name": "air",
+                "type": "boolean",
+                "value": false
+              }
+            ],
+            "states": [
+              {
+                "name": "DiLai",
+                "clip": "",
+                "blend": {
+                  "parameter": "speed",
+                  "clips": [
+                    {
+                      "clip": "Idle",
+                      "at": 0
+                    },
+                    {
+                      "clip": "Walking",
+                      "at": 2.2
+                    },
+                    {
+                      "clip": "Running",
+                      "at": 6.5
+                    }
+                  ]
+                },
+                "speed": 1.5,
+                "loop": true,
+                "x": 80,
+                "y": 90
+              },
+              {
+                "name": "Nhay",
+                "clip": "Jump",
+                "blend": null,
+                "speed": 1,
+                "loop": false,
+                "x": 320,
+                "y": 90
+              }
+            ],
+            "transitions": [
+              {
+                "from": "DiLai",
+                "to": "Nhay",
+                "duration": 0.12,
+                "atEnd": false,
+                "when": [
+                  {
+                    "parameter": "air",
+                    "is": "=",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "from": "Nhay",
+                "to": "DiLai",
+                "duration": 0.15,
+                "atEnd": false,
+                "when": [
+                  {
+                    "parameter": "air",
+                    "is": "=",
+                    "value": false
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "HUD",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "Canvas": {
+          "enabled": true,
+          "space": "Screen",
+          "units": 720,
+          "order": 10
+        }
+      },
+      "path": "KhungThamQuan/HUD"
+    },
+    {
+      "name": "TieuDe",
+      "path": "KhungThamQuan/HUD/TieuDe",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Text",
+          "anchor": "Top Right",
+          "x": -16,
+          "y": 12,
+          "width": 0,
+          "height": 0,
+          "text": "  BIÊN HÒA, ĐỒNG NAI  »  TRƯỜNG ĐẠI HỌC LẠC HỒNG  ",
+          "fontSize": 15,
+          "bold": false,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#0b1a33",
+          "backgroundOpacity": 0.45,
+          "radius": 4
+        }
+      }
+    },
+    {
+      "name": "QuayLai",
+      "path": "KhungThamQuan/HUD/QuayLai",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Top Left",
+          "x": 12,
+          "y": 10,
+          "width": 126,
+          "height": 34,
+          "text": "←  Toàn cảnh",
+          "fontSize": 14,
+          "bold": false,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 4
+        },
+        "NutBam": {
+          "viec": "toancanh",
+          "coSo": ""
+        }
+      }
+    },
+    {
+      "name": "GoiY",
+      "path": "KhungThamQuan/HUD/GoiY",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Text",
+          "anchor": "Bottom",
+          "x": 0,
+          "y": -62,
+          "width": 0,
+          "height": 0,
+          "text": "",
+          "fontSize": 12.5,
+          "bold": false,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#0b1a33",
+          "backgroundOpacity": 0.45,
+          "radius": 4
+        }
+      }
+    },
+    {
+      "name": "CheDo",
+      "path": "KhungThamQuan/HUD/CheDo",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Panel",
+          "anchor": "Bottom",
+          "x": 0,
+          "y": -12,
+          "width": 0,
+          "height": 42,
+          "text": "",
+          "fontSize": 14,
+          "bold": false,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#0b1a33",
+          "backgroundOpacity": 0.75,
+          "radius": 6,
+          "arrange": "Row",
+          "gap": 4,
+          "padding": 4
+        }
+      }
+    },
+    {
+      "name": "trencao",
+      "path": "KhungThamQuan/HUD/CheDo/trencao",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 34,
+          "text": "1  Trên cao",
+          "fontSize": 14,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 0,
+          "radius": 4
+        },
+        "NutBam": {
+          "viec": "trencao",
+          "coSo": ""
+        }
+      }
+    },
+    {
+      "name": "dibo",
+      "path": "KhungThamQuan/HUD/CheDo/dibo",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 34,
+          "text": "2  Thăm quan",
+          "fontSize": 14,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 0,
+          "radius": 4
+        },
+        "NutBam": {
+          "viec": "dibo",
+          "coSo": ""
+        }
+      }
+    },
+    {
+      "name": "freecam",
+      "path": "KhungThamQuan/HUD/CheDo/freecam",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 34,
+          "text": "3  Freecam",
+          "fontSize": 14,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 0,
+          "radius": 4
+        },
+        "NutBam": {
+          "viec": "freecam",
+          "coSo": ""
+        }
+      }
+    },
+    {
+      "name": "NutDanhSach",
+      "path": "KhungThamQuan/HUD/NutDanhSach",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Bottom Left",
+          "x": 12,
+          "y": -12,
+          "width": 42,
+          "height": 42,
+          "text": "☰",
+          "fontSize": 20,
+          "bold": false,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 0
+        },
+        "NutBam": {
+          "viec": "danhsach",
+          "coSo": ""
+        }
+      }
+    },
+    {
+      "name": "DanhSach",
+      "path": "KhungThamQuan/HUD/DanhSach",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Panel",
+          "anchor": "Bottom Left",
+          "x": 12,
+          "y": -62,
+          "width": 0,
+          "height": 0,
+          "text": "",
+          "fontSize": 14,
+          "bold": false,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#0b1a33",
+          "backgroundOpacity": 0.8,
+          "radius": 4,
+          "arrange": "Column",
+          "gap": 4,
+          "padding": 8
+        }
+      }
+    },
+    {
+      "name": "CoSo1",
+      "path": "KhungThamQuan/HUD/DanhSach/CoSo1",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 150,
+          "height": 32,
+          "text": "CƠ SỞ 1",
+          "fontSize": 13,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 2
+        },
+        "NutBam": {
+          "viec": "coso",
+          "coSo": "CoSo1"
+        }
+      }
+    },
+    {
+      "name": "CoSo2",
+      "path": "KhungThamQuan/HUD/DanhSach/CoSo2",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 150,
+          "height": 32,
+          "text": "CƠ SỞ 2",
+          "fontSize": 13,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 2
+        },
+        "NutBam": {
+          "viec": "coso",
+          "coSo": "CoSo2"
+        }
+      }
+    },
+    {
+      "name": "CoSo3",
+      "path": "KhungThamQuan/HUD/DanhSach/CoSo3",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 150,
+          "height": 32,
+          "text": "CƠ SỞ 3",
+          "fontSize": 13,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 2
+        },
+        "NutBam": {
+          "viec": "coso",
+          "coSo": "CoSo3"
+        }
+      }
+    },
+    {
+      "name": "CoSo4",
+      "path": "KhungThamQuan/HUD/DanhSach/CoSo4",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 150,
+          "height": 32,
+          "text": "CƠ SỞ 4",
+          "fontSize": 13,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 2
+        },
+        "NutBam": {
+          "viec": "coso",
+          "coSo": "CoSo4"
+        }
+      }
+    },
+    {
+      "name": "CoSo5",
+      "path": "KhungThamQuan/HUD/DanhSach/CoSo5",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 150,
+          "height": 32,
+          "text": "CƠ SỞ 5",
+          "fontSize": 13,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 2
+        },
+        "NutBam": {
+          "viec": "coso",
+          "coSo": "CoSo5"
+        }
+      }
+    },
+    {
+      "name": "CoSo6",
+      "path": "KhungThamQuan/HUD/DanhSach/CoSo6",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 150,
+          "height": 32,
+          "text": "CƠ SỞ 6",
+          "fontSize": 13,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 2
+        },
+        "NutBam": {
+          "viec": "coso",
+          "coSo": "CoSo6"
+        }
+      }
+    },
+    {
+      "name": "CoSoDuoc",
+      "path": "KhungThamQuan/HUD/DanhSach/CoSoDuoc",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 150,
+          "height": 32,
+          "text": "CƠ SỞ DƯỢC",
+          "fontSize": 13,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 2
+        },
+        "NutBam": {
+          "viec": "coso",
+          "coSo": "CoSoDuoc"
+        }
+      }
+    },
+    {
+      "name": "CoSoLHBS",
+      "path": "KhungThamQuan/HUD/DanhSach/CoSoLHBS",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 150,
+          "height": 32,
+          "text": "CƠ SỞ LHBS",
+          "fontSize": 13,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 2
+        },
+        "NutBam": {
+          "viec": "coso",
+          "coSo": "CoSoLHBS"
+        }
+      }
+    },
+    {
+      "name": "CoSoGDTC",
+      "path": "KhungThamQuan/HUD/DanhSach/CoSoGDTC",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Button",
+          "anchor": "Center",
+          "x": 0,
+          "y": 0,
+          "width": 150,
+          "height": 32,
+          "text": "SÂN THỂ CHẤT",
+          "fontSize": 13,
+          "bold": true,
+          "align": "Center",
+          "textColor": "#ffffff",
+          "background": "#1f4e9e",
+          "backgroundOpacity": 1,
+          "radius": 2
+        },
+        "NutBam": {
+          "viec": "coso",
+          "coSo": "CoSoGDTC"
+        }
+      }
+    },
+    {
+      "name": "NguonBanDo",
+      "path": "KhungThamQuan/HUD/NguonBanDo",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "UI": {
+          "enabled": true,
+          "kind": "Text",
+          "anchor": "Bottom Right",
+          "x": -8,
+          "y": -6,
+          "width": 0,
+          "height": 0,
+          "text": "Bản đồ © OpenStreetMap contributors",
+          "fontSize": 10,
+          "bold": false,
+          "align": "Center",
+          "textColor": "#24364f",
+          "background": "#000000",
+          "backgroundOpacity": 0,
+          "radius": 0
+        }
+      }
+    }
+  ]
+}

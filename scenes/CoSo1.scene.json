@@ -1,0 +1,1176 @@
+{
+  "version": 1,
+  "name": "CoSo1",
+  "sky": {
+    "mode": "skybox",
+    "zenith": "#2f86de",
+    "midSky": "#6db7f5",
+    "horizon": "#dbe8f1",
+    "cloudOpacity": 100,
+    "rotation": 0
+  },
+  "lighting": {
+    "ambient": 1,
+    "sky": "#ffffff",
+    "ground": "#8a9488"
+  },
+  "objects": [
+    {
+      "name": "Dat",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "BoxCollider": {
+          "enabled": true,
+          "center": [
+            0,
+            -1,
+            0
+          ],
+          "size": [
+            600,
+            2,
+            600
+          ],
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "KhuPho",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "KhuPhoCoSo1": {},
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "CoSo",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "NoiThat": {}
+      }
+    },
+    {
+      "name": "LHU_CoSo1",
+      "path": "CoSo/LHU_CoSo1",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        -0.09,
+        0,
+        9.724
+      ],
+      "rotationDeg": [
+        0,
+        72.46,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "assetUrl": "/models/LHU_CoSo1.glb"
+    },
+    {
+      "name": "VaChamDoDac",
+      "path": "CoSo/LHU_CoSo1/VaChamDoDac",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "VaChamCoSo1": {},
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "VungRong",
+      "path": "CoSo/LHU_CoSo1/VungRong",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "VungRongCoSo1": {}
+      }
+    },
+    {
+      "name": "KhuonVien",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/KhuonVien",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "DayLMAO",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/DayLMAO",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "DayA",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/DayA",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "DayB",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/DayB",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "DayC",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/DayC",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "NhaBenCanh",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/NhaBenCanh",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayC_PhongHoc_Room_A",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayC_PhongHoc_Room_A",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayC_PhongHoc_Room_B",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayC_PhongHoc_Room_B",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayC_PhongHoc_Room_C",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayC_PhongHoc_Room_C",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayC_PhongHoc_Room_D",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayC_PhongHoc_Room_D",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayC_Stair_Room_Door_Wall",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayC_Stair_Room_Door_Wall",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayC_WC_Entrance",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayC_WC_Entrance",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayB_WC_Entrance",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayB_WC_Entrance",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_Courtyard_Tree_01",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_Courtyard_Tree_01",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayA_Balcony_Planter",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayA_Balcony_Planter",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayA_StairHall_Planter",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayA_StairHall_Planter",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayA_SideRail_Planter",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayA_SideRail_Planter",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_Library_Tall_Shelf_A",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_Library_Tall_Shelf_A",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_Library_Tall_Shelf_B",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_Library_Tall_Shelf_B",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_Library_Wall_Bookcase_A",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_Library_Wall_Bookcase_A",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_Library_Wall_Bookcase_B",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_Library_Wall_Bookcase_B",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_Courtyard_StoneBench_Mesh",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_Courtyard_StoneBench_Mesh",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "TruongHoc_DayB_Hall_Stone_Table_1",
+      "path": "CoSo/LHU_CoSo1/CoSo1/TruongHoc/TruongHoc_DayB_Hall_Stone_Table_1",
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "MeshCollider": {
+          "enabled": true,
+          "convex": false,
+          "isTrigger": false,
+          "friction": 0.6,
+          "bounciness": 0
+        }
+      }
+    },
+    {
+      "name": "ChoDung",
+      "path": "CoSo/ChoDung",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        48.0,
+        0,
+        -34.86
+      ],
+      "rotationDeg": [
+        0,
+        162.46,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "PlayerSpawn": {}
+      }
+    },
+    {
+      "name": "PhongBan",
+      "path": "CoSo/PhongBan",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {}
+    },
+    {
+      "name": "PhongMay",
+      "path": "CoSo/PhongBan/PhongMay",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        10.3,
+        6.4,
+        33.2
+      ],
+      "rotationDeg": [
+        0,
+        -111.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "PhongBan": {
+          "ten": "Phòng máy",
+          "noi": "Dãy C, tầng 2 đến 5",
+          "hinh": "mayTinh",
+          "coViTri": true
+        }
+      }
+    },
+    {
+      "name": "PhongFitwan",
+      "path": "CoSo/PhongBan/PhongFitwan",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        16.8,
+        6.7,
+        15.6
+      ],
+      "rotationDeg": [
+        0,
+        -111.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "PhongBan": {
+          "ten": "Phòng Fitwan",
+          "noi": "Dãy C, tầng 2 (C201)",
+          "hinh": "mayTinh",
+          "coViTri": true
+        }
+      }
+    },
+    {
+      "name": "ThuVien",
+      "path": "CoSo/PhongBan/ThuVien",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        -6.5,
+        6.7,
+        51.2
+      ],
+      "rotationDeg": [
+        0,
+        158.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "PhongBan": {
+          "ten": "Phòng Thư viện",
+          "noi": "Dãy A, tầng 2 (A201)",
+          "hinh": "sach",
+          "coViTri": true
+        }
+      }
+    },
+    {
+      "name": "GiangDuong",
+      "path": "CoSo/PhongBan/GiangDuong",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        -13.9,
+        9.7,
+        48.3
+      ],
+      "rotationDeg": [
+        0,
+        158.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "PhongBan": {
+          "ten": "Giảng Đường",
+          "noi": "Dãy A, tầng 3 (A301)",
+          "hinh": "truong",
+          "coViTri": true
+        }
+      }
+    },
+    {
+      "name": "PhongDaoTao",
+      "path": "CoSo/PhongBan/PhongDaoTao",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        -7.2,
+        3.1,
+        -11.9
+      ],
+      "rotationDeg": [
+        0,
+        36.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "PhongBan": {
+          "ten": "Phòng Đào tạo",
+          "noi": "Dãy B, tầng 1",
+          "hinh": "vanPhong",
+          "coViTri": true
+        }
+      }
+    },
+    {
+      "name": "DieuKhien",
+      "isEmpty": true,
+      "static": false,
+      "tag": "Untagged",
+      "layer": "Default",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "prefab": "KhungThamQuan"
+    }
+  ]
+}
