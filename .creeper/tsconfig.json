@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": [
+      "ES2023",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "types": [],
+    "paths": {
+      "creeper": [
+        "/home/quang/Desktop/creeper/runtime/index.ts"
+      ],
+      "three": [
+        "/home/quang/Desktop/creeper/node_modules/@types/three"
+      ],
+      "three/addons/*": [
+        "/home/quang/Desktop/creeper/node_modules/@types/three/examples/jsm/*"
+      ],
+      "three/*": [
+        "/home/quang/Desktop/creeper/node_modules/@types/three/*"
+      ]
+    }
+  }
+}

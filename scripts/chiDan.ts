@@ -34,6 +34,8 @@ const MEP = 14;
 export class ChiDan {
   /** Phòng chọn trong bảng: biển màu vàng, ra ngoài màn hình thì nằm ở mép để chỉ hướng. */
   dich: PhongBan | null = null;
+  /** Đang ở trong phòng: không cần biển nào. */
+  tat = false;
   private readonly lop = the('div', 'chi-dan');
   private readonly moc: readonly Moc[];
   private to = '';
@@ -65,7 +67,7 @@ export class ChiDan {
     const thay: Moc[] = [];
     for (const m of this.moc) {
       const laDich = m.phong === this.dich;
-      if (!nguoi && !laDich) { this.an(m); continue; }
+      if (this.tat || (!nguoi && !laDich)) { this.an(m); continue; }
       const cach = nguoi ? `${Math.round(Math.hypot(m.cho.x - nguoi.x, m.cho.z - nguoi.z))} m` : '';
       this.viet(m, [m.phong.noi, cach].filter(Boolean).join(' · '));
       p.copy(m.cho).applyMatrix4(nhin);

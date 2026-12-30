@@ -6,6 +6,7 @@ import { MAU } from './mauSac';
 import { GIOI, type Gioi } from './nhanVat';
 import type PhongBan from './PhongBan';
 import { napKieu } from './kieu';
+import { XemPhong } from './xemPhong';
 
 /** Cảm ứng: cạnh ngắn màn hình từ chừng này (px) là máy tính bảng, mọi thứ to thêm chừng này lần. */
 const [CANH_TABLET, TO_TABLET] = [600, 1.2];
@@ -227,6 +228,7 @@ export class GiaoDien {
   private readonly nutNguoi = new Map<Gioi, HTMLElement>();
   private readonly nutPhong = new Map<PhongBan, HTMLElement>();
   private coPhong = false;
+  private gonBang: (thu: boolean) => void = () => {};
   private readonly nghe = new AbortController();
   private readonly giu = new Set<string>();
   private cho = 0;
@@ -305,7 +307,7 @@ export class GiaoDien {
     const dong = (p: PhongBan) => [bieuTuong(p.hinh), the('div', 'chu', the('span', 'ten', p.ten), ...(p.noi ? [the('span', 'phu', p.noi)] : []))];
     const [co, chua] = [phong.filter((p) => p.coViTri), phong.filter((p) => !p.coViTri)];
     const ds = the('div', 'ds', ...co.map((p) => {
-      const nut = nutBam('dong', `Xem vị trí ${p.ten}`, () => chon(p), ...dong(p), bieuTuong('ghim'));
+      const nut = nutBam('dong', `${XemPhong.co(p) ? 'Vào xem' : 'Xem vị trí'} ${p.ten}`, () => chon(p), ...dong(p), bieuTuong('ghim'));
       this.nutPhong.set(p, nut);
       return nut;
     }));
@@ -313,10 +315,11 @@ export class GiaoDien {
     ds.append(...chua.map((p) => the('div', 'dong', ...dong(p))));
     const bang = the('div', 'phong');
     const gon = (thu: boolean) => {
-      bang.classList.toggle('gon', GiaoDien.gonPhong = thu);
+      bang.classList.toggle('gon', thu);
       dau.ariaExpanded = String(!thu);
     };
-    const dau = nutBam('dau-phong', 'Thu gọn, mở bảng phòng ban', () => gon(!GiaoDien.gonPhong), bieuTuong('cua'), the('span', '', 'Phòng ban'), the('span', 'dem', String(phong.length)), bieuTuong('mo'));
+    this.gonBang = gon;
+    const dau = nutBam('dau-phong', 'Thu gọn, mở bảng phòng ban', () => gon(GiaoDien.gonPhong = !bang.classList.contains('gon')), bieuTuong('cua'), the('span', '', 'Phòng ban'), the('span', 'dem', String(phong.length)), bieuTuong('mo'));
     bang.append(dau, ds);
     gon(GiaoDien.gonPhong);
     this.khung.insertBefore(bang, this.goiY);
@@ -327,6 +330,8 @@ export class GiaoDien {
       nut.classList.toggle('dang', cua === phong);
       nut.ariaPressed = String(cua === phong);
     }
+    // Điện thoại dựng dọc: bảng che mất phòng đang xem nên tự thu lại, ra ngoài thì trả về như người dùng để
+    this.gonBang(GiaoDien.gonPhong || (phong !== null && XemPhong.co(phong) && this.dung && !!this.man?.classList.contains('hep')));
   }
 
   /** Thêm chỗ chọn nhân vật, chỉ hiện khi đi bộ. */

@@ -10,6 +10,7 @@ import type { Gioi } from './nhanVat';
 import PhongBan from './PhongBan';
 import { TOAN_CANH, boHinh, nhoLai, sangCanh } from './sangCanh';
 import TrenCao from './TrenCao';
+import { XemPhong, truocCua } from './xemPhong';
 
 const GOI_Y: Readonly<Record<TenCheDo, HuongDan>> = {
   trencao: [
@@ -50,6 +51,21 @@ const GOI_Y_TAY: Readonly<Record<TenCheDo, HuongDan>> = {
     { hinh: 'motNgon', viec: 'Kéo để xoay' },
   ],
 };
+/** Đang ở trong một phòng (vẫn là chế độ trên cao). */
+const GOI_Y_PHONG: HuongDan = [
+  { hinh: 'chuotTrai', viec: 'Kéo để nhìn quanh' },
+  { hinh: 'conLan', viec: 'Lăn để phóng to' },
+  { phim: '2', viec: 'Thăm quan từ cửa phòng' },
+  { phim: '1', viec: 'Ra ngoài' },
+];
+const GOI_Y_PHONG_TAY: HuongDan = [
+  { hinh: 'motNgon', viec: 'Kéo để nhìn quanh' },
+  { hinh: 'haiNgon', viec: 'Chụm để phóng to' },
+];
+/** Bay được chừng này phần chuyến vào phòng thì coi như đã qua cửa. */
+const QUA_CUA = 0.6;
+/** Ra khỏi phòng nhanh hơn lúc vào chừng này lần. */
+const RA_NHANH = 0.5;
 /** Khi đi bộ mà con trỏ đang bị khóa. */
 const GOI_Y_KHOA: HuongDan = [
   { hinh: 'diChuot', viec: 'Di để xoay' },
@@ -69,9 +85,11 @@ const GOI_Y_KHOA: HuongDan = [
 export default class ThamQuan extends Script {
   static fields = {
     giayBay: { label: 'Thời gian bay (giây)', min: 0, step: 0.1 },
+    giayVaoPhong: { label: 'Thời gian bay vào phòng (giây)', min: 0, step: 0.1 },
   };
 
   giayBay = 1.2;
+  giayVaoPhong = 5;
 
   _ten: TenCheDo | null = null;
   _cheDo!: Record<TenCheDo, CheDo>;
@@ -82,6 +100,9 @@ export default class ThamQuan extends Script {
   _giaoDien: GiaoDien | null = null;
   _chiDan: ChiDan | null = null;
   _trenCao!: TrenCao;
+  _xem!: XemPhong;
+  /** Chuyến bay đang chạy dài chừng này giây. */
+  _giay = 0;
   _dangDi = false;
   /** Con trỏ đang bị khóa. Chỉ khi đi bộ. */
   _khoa = false;
@@ -103,6 +124,7 @@ export default class ThamQuan extends Script {
     boSocBong(coSo);
     this._diBo = diBo;
     this._trenCao = trencao;
+    this._xem = new XemPhong(game);
     this._cheDo = { trencao, dibo: diBo, freecam };
     this._may = new MayQuay(camera, game.find('NangGan', object), game.find('NangXa', object));
     this._chuot.bat();
@@ -139,8 +161,12 @@ export default class ThamQuan extends Script {
     if (input.pressed('Digit0')) this.veToanCanh();
     if (this._ten === 'dibo' && input.pressed('KeyG')) this.doiNguoi(this._diBo.gioi === 'nam' ? 'nu' : 'nam');
     this._diBo.diChuyen(dt, this._ten === 'dibo' ? this._chuot : null);
-    this._cheDo[this._ten!].capNhat(dt, may.dich, this._chuot);
-    may.capNhat(dt, this.giayBay);
+    const { _xem: xem } = this;
+    if (xem.dang) xem.capNhat(may.dich, this._chuot);
+    else this._cheDo[this._ten!].capNhat(dt, may.dich, this._chuot);
+    may.gocMo = xem.dang ? xem.gocMo(this.game.camera.aspect) : may.gocSan;
+    may.capNhat(dt, this._giay);
+    if (this._chiDan) this._chiDan.tat = !!xem.dang && may.phan > 0.5;
     this._chiDan?.capNhat(dt, may.hienTai, this._ten === 'dibo' ? this._diBo.object.position : null);
     if (input.mouseCaptured !== this._khoa) this.veHud();
   }
@@ -153,18 +179,42 @@ export default class ThamQuan extends Script {
     const vuaToi = this._ten === null;
     this._ten = ten;
     this._chuot.bo();
-    this._may.bay();
+    const trongPhong = this._xem.dang !== null, duongRa = this._xem.ra(this._may.phan > QUA_CUA);
+    // Sang thăm quan thì chỉ bay ra tới cửa, nhân vật đứng ở đó
+    this._may.bay(ten === 'trencao' ? duongRa : ten === 'dibo' ? duongRa.slice(0, -1) : []);
+    this._giay = trongPhong && ten === 'trencao' ? this.giayVaoPhong * RA_NHANH : this.giayBay;
     this._cheDo[ten].vao(this._may.hienTai, this._coSo, vuaToi);
+    const chon = this._chiDan?.dich, cua = chon && truocCua(chon);
+    if (ten === 'dibo' && cua) {
+      this._diBo.toi(cua);
+      this.datPhong(null);
+    } else if (trongPhong && ten === 'trencao') this.datPhong(null);
     this.veHud();
   }
 
-  /** Bấm một phòng trong bảng: nhìn từ trên cao vào nó, và khi thăm quan thì chỉ đường tới nó. Bấm lần nữa là thôi. */
+  private datPhong(phong: PhongBan | null) {
+    if (this._chiDan) this._chiDan.dich = phong;
+    this._giaoDien?.dangChonPhong(phong);
+  }
+
+  /** Bấm một phòng trong bảng: bay từ từ qua cửa vào xem bên trong. Bấm lần nữa là ra. Phòng chưa đặt góc nhìn thì chỉ nhìn cửa từ trên cao. */
   private chonPhong(phong: PhongBan) {
     if (!this._chiDan || this._dangDi) return;
-    const thoi = this._chiDan.dich === phong;
-    this._chiDan.dich = thoi ? null : phong;
-    this._giaoDien?.dangChonPhong(this._chiDan.dich);
-    if (thoi || this._ten !== 'trencao') this.chuyen('trencao');
+    const vaoDuoc = XemPhong.co(phong), thoi = this._chiDan.dich === phong && (!vaoDuoc || this._xem.dang === phong);
+    if (vaoDuoc && !thoi) {
+      // Đang ở phòng khác thì đường dài hơn: ra cửa bên này rồi vào cửa bên kia
+      const oTrong = this._xem.dang !== null && this._may.phan > QUA_CUA;
+      this._giay = this.giayVaoPhong * (oTrong ? 1.3 : 1);
+      this._ten = 'trencao';
+      this._chuot.bo();
+      this._may.bay(this._xem.vao(phong, oTrong, this._may.hienTai.viTri));
+      this.datPhong(phong);
+      this.veHud();
+      return;
+    }
+    if (thoi && this._xem.dang) return this.chuyen('trencao');
+    this.datPhong(thoi ? null : phong);
+    if (this._xem.dang || thoi || this._ten !== 'trencao') this.chuyen('trencao');
     if (thoi) return;
     const ra = phong.object.getWorldDirection(new Vector3());
     this._trenCao.nhin(phong.object.getWorldPosition(new Vector3()), MathUtils.radToDeg(Math.atan2(ra.x, ra.z)));
@@ -211,6 +261,7 @@ export default class ThamQuan extends Script {
 
   private veHud() {
     this._khoa = this.input.mouseCaptured;
-    this._giaoDien?.cheDo(this._ten!, GOI_Y_TAY[this._ten!], this._khoa ? GOI_Y_KHOA : GOI_Y[this._ten!]);
+    if (this._xem.dang) this._giaoDien?.cheDo(this._ten!, GOI_Y_PHONG_TAY, GOI_Y_PHONG);
+    else this._giaoDien?.cheDo(this._ten!, GOI_Y_TAY[this._ten!], this._khoa ? GOI_Y_KHOA : GOI_Y[this._ten!]);
   }
 }

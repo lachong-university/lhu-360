@@ -78,9 +78,8 @@ export default class DiBo extends Script implements CheDo {
     for (const ten of GIOI) this._dang[ten].vat.visible = ten === gioi;
   }
 
-  /** Đưa nhân vật tới "ChoDung" (trước cổng) của một cơ sở, quay mặt theo hướng của nó. */
-  toi(coSo: Object3D) {
-    const cho = coSo.getObjectByName('ChoDung') ?? coSo;
+  /** Đưa nhân vật tới chỗ của một object, quay mặt theo hướng của nó (ngược với trục Z xanh dương). */
+  toi(cho: Object3D) {
     cho.getWorldPosition(this.object.position);
     this.object.position.y += 0.1;
     const nhin = cho.getWorldDirection(new Vector3()).negate();
@@ -92,11 +91,11 @@ export default class DiBo extends Script implements CheDo {
     this._cao = this.object.position.y;
   }
 
-  /** Lần đầu đi bộ trong scene này thì bắt đầu trước cổng; đổi qua chế độ khác rồi quay lại thì đứng nguyên chỗ cũ. */
+  /** Lần đầu đi bộ trong scene này thì bắt đầu trước cổng (đang xem một phòng thì ThamQuan đưa tới cửa phòng đó); đổi qua chế độ khác rồi quay lại thì đứng nguyên chỗ cũ. */
   vao(_tu: TuThe, coSo: Object3D | null) {
     if (coSo && !this._hop) {
       this._hop = hopCua(coSo);
-      this.toi(coSo);
+      this.toi(coSo.getObjectByName('ChoDung') ?? coSo);
     }
     this._cach = this.cachCamera;
   }

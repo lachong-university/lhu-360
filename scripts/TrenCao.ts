@@ -2,6 +2,7 @@ import { Script } from 'creeper';
 import { Box3, MathUtils, Quaternion, Vector3, type Object3D } from 'three';
 import type { CheDo, Chuot, TuThe } from './cheDo';
 import { BIEN } from './banDo';
+import { CONG } from './datModel';
 import { nhoLai } from './sangCanh';
 import { giuQuanh, hopCua } from './vungCoSo';
 
@@ -14,6 +15,13 @@ const NAM_NGANG = { x: 0, z: -50, xa: 1500, doc: 22, huong: 20 };
 
 /** Chọn một phòng trong bảng thì đứng cách nó chừng này mét, chúi chừng này độ. */
 const [XA_PHONG, DOC_PHONG] = [70, 26];
+
+/** Hướng nhìn thẳng vào cổng của một cơ sở (độ): theo ChoDung trong scene riêng của nó, còn ở toàn cảnh thì theo datModel.ts. */
+function huongCong(coSo: Object3D): number | null {
+  const ra = coSo.getObjectByName('ChoDung')?.getWorldDirection(new Vector3());
+  if (ra) return MathUtils.radToDeg(Math.atan2(ra.x, ra.z));
+  return CONG[coSo.name.replace('CoSo', 'cs').toLowerCase()]?.[2] ?? CONG[coSo.name.replace('CoSo', '').toLowerCase()]?.[2] ?? null;
+}
 
 /** Nhìn từ trên cao: kéo để xoay quanh một điểm trên mặt đất, chuột phải (hoặc hai ngón) để dời điểm đó, lăn (hoặc chụm) để tới gần. */
 export default class TrenCao extends Script implements CheDo {
@@ -46,7 +54,10 @@ export default class TrenCao extends Script implements CheDo {
     const { _dich: dich } = this;
     this._hop = coSo && hopCua(coSo);
     if (this._hop) {
-      if (!this._xa) dich.huong = nhoLai(this.game).huong ?? this.huong; // vừa từ scene khác sang
+      const cong = huongCong(coSo!), trongScene = !!coSo!.getObjectByName('ChoDung');
+      if (this._xa) {
+        if (!trongScene && cong !== null) this.quayToi(cong); // từ toàn cảnh bay tới: xoay dần về phía cổng
+      } else dich.huong = (trongScene ? cong : nhoLai(this.game).huong) ?? this.huong; // vừa vào cơ sở thì nhìn vào cổng, vừa từ cơ sở ra thì giữ hướng cũ
       this._hop.getCenter(dich.tam).setY(0);
       const { min, max } = this._hop;
       const rong = Math.max(Math.hypot(max.x - min.x, max.z - min.z), 90);
@@ -73,7 +84,12 @@ export default class TrenCao extends Script implements CheDo {
     const { _dich: dich } = this;
     dich.tam.copy(cho);
     [dich.xa, dich.doc] = [XA_PHONG * Math.max(1.3 / this.game.camera.aspect, 1), DOC_PHONG];
-    dich.huong += MathUtils.euclideanModulo(huong - dich.huong + 180, 360) - 180; // quay theo chiều gần hơn
+    this.quayToi(huong);
+  }
+
+  /** Đổi hướng nhìn, quay theo chiều gần hơn. */
+  private quayToi(huong: number) {
+    this._dich.huong += MathUtils.euclideanModulo(huong - this._dich.huong + 180, 360) - 180;
   }
 
   capNhat(dt: number, { viTri, huong }: TuThe, chuot: Chuot) {

@@ -29,10 +29,15 @@ const SUA_NHA: Record<string, { bo: number[]; them: Diem[][]; muiTen: Diem }> = 
     [[-38, -8], [-30, -8], [-30, 8], [-38, 8]], [[10, -6], [23, -6], [23, 9], [10, 9]],
   ] },
 };
+/** Suối cắt ngang đất của trường thì nắn cho chạy vòng ngoài hàng rào (tọa độ bản đồ): thay các điểm nằm giữa `tu` và `den`. */
+const NAN_SUOI: { tu: Diem; den: Diem; diem: Diem[] }[] = [
+  // Phía bắc cơ sở 2
+  { tu: [737.2, 142], den: [796.6, 220.4], diem: [[724.0, 178.5], [721.5, 208.5], [722.5, 217.5], [726.5, 223.0], [735.5, 224.2], [769.5, 222.5], [782.5, 222.2]] },
+];
 /** Hẻm từ đường lớn vào cổng. */
 const LOI_VAO: Record<string, { rong: number; diem: Diem[] }> = { cs6: { rong: 4, diem: [[36, -54], [10, -48.5]] } };
 /** Nhà xưởng lớn quanh cơ sở 1 và 2 (tọa độ bản đồ): x, z, rộng, sâu, cao, góc. */
-const NHA_XUONG: [number, number, number, number, number, number][] = [[764, 193, 56, 48, 8, 20], [898, 343, 50, 84, 9, -8]];
+const NHA_XUONG: [number, number, number, number, number, number][] = [[762.5, 188.8, 56, 39, 8, 20], [898, 343, 50, 84, 9, -8]];
 /** Bán đảo Bửu Long: chỗ nào không có nhà, đường thì là cây cối. */
 const RUNG = { x0: -1350, x1: 1000, z0: -1100, z1: 650, moi: 75 };
 /** Sân bay Biên Hòa: đất trống, không cây. */
@@ -205,6 +210,11 @@ for (const e of khuVuc) {
   const rong = BE_RONG[highway ?? ''];
   if (rong) for (const d of trongBien(doi(e.geometry))) duong.push({ rong, cau: !!bridge && bridge !== 'no', loai: highway!, diem: gian(d, 0.4) });
   if (highway && e.tags?.name === 'Đường Ven Sông Đồng Nai') venSong.push(...trongBien(doi(e.geometry)));
+}
+for (const { tu, den, diem } of NAN_SUOI) for (const s of suoi) {
+  const tai = (p: Diem) => s.diem.findIndex((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 1);
+  const [a, b] = [tai(tu), tai(den)];
+  if (a >= 0 && b > a) s.diem.splice(a + 1, b - a - 1, ...diem);
 }
 for (const s of suoi) toDuong(s.diem, s.rong / 2 + 1, NUOC);
 for (const d of duong) toDuong(d.diem, d.rong / 2 + 1, DUONG);
